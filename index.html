@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Brick Breaker (Roo Vibe Coding)</title>
+  <style>
+    body { margin: 0; background: #111; color: #ddd; font-family: system-ui, Arial; }
+    .wrap { display: grid; place-items: center; min-height: 100vh; gap: 12px; }
+    canvas { background: #000; border: 1px solid #333; }
+    .hint { font-size: 14px; opacity: .85; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hint">Move mouse to control paddle. (Later: keyboard)</div>
+    <canvas id="game" width="480" height="320"></canvas>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
